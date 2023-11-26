@@ -1,0 +1,33 @@
+[Desktop Entry]
+FullScreen=false
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[MainWindow]
+2 screens: Window-Maximized=true
+State=AAAA/wAAAAD9AAAAAQAAAAAAAADIAAAFYfwCAAAAAfsAAAAcAG8AawB1AGwAYQByAF8AcwBpAGQAZQBiAGEAcgEAAAA9AAAFYQAAAPYA///+AAAGlAAABWEAAAAEAAAABAAAAAgAAAAI/AAAAAMAAAABAAAAAQAAACwAcQB1AGkAYwBrAEEAbgBuAG8AdABhAHQAaQBvAG4AVABvAG8AbABCAGEAcgIAAAAA/////wAAAAAAAAAAAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAAAAAAAgAAAAEAAAAiAGEAbgBuAG8AdABhAHQAaQBvAG4AVABvAG8AbABCAGEAcgAAAAAA/////wAAAAAAAAAA
+ToolBarsMovable=Disabled
+
+[Recent Files]
+File1[$e]=$HOME/Pictures/Wallpapers/no-horny.png
+File10[$e]=$HOME/Pictures/Ultrawide-Wallpapers/fz7u6ljc1l361.png
+File2[$e]=$HOME/Pictures/Wallpapers/temporamat_whole.png
+File3[$e]=$HOME/Pictures/Wallpapers/unknown.png
+File4[$e]=$HOME/Pictures/Wallpapers/chill-adventure.png
+File5[$e]=$HOME/Pictures/Wallpapers/gundam.png
+File6[$e]=$HOME/Pictures/Wallpapers/image28.png
+File7[$e]=$HOME/Pictures/Wallpapers/mega-charizard-rainbow-gruv-material.png
+File8[$e]=$HOME/Pictures/Wallpapers/mega-charizard-rainbow-nord-II.png
+File9[$e]=$HOME/Pictures/Wallpapers/nasa.png
+Name1[$e]=no-horny.png
+Name10[$e]=fz7u6ljc1l361.png
+Name2[$e]=temporamat_whole.png
+Name3[$e]=unknown.png
+Name4[$e]=chill-adventure.png
+Name5[$e]=gundam.png
+Name6[$e]=image28.png
+Name7[$e]=mega-charizard-rainbow-gruv-material.png
+Name8[$e]=mega-charizard-rainbow-nord-II.png
+Name9[$e]=nasa.png

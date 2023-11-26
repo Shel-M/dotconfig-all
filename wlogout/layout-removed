@@ -1,0 +1,19 @@
+{
+  "label": "lock",
+  "text": "Lock",
+  "action" : "swaylock",
+  "keybind": "l"
+}
+{
+  "label": "hibernate",
+  "text": "Hibernate",
+  "action": "systemctl hibernate",
+  "keybind": "h"
+}
+{
+  "label": "suspend",
+  "text": "Suspend",
+  "action": "systemctl suspend",
+  "keybind": "s"
+}
+

@@ -1,0 +1,9 @@
+[default]
+path = "/home/shel/Pictures/Wallpapers"
+duration = "30m"
+sorting = "random"
+
+[DP-1]
+path = "/home/shel/Pictures/Ultrawide-Wallpapers"
+duration = "30m"
+sorting = "random"

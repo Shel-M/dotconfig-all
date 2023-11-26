@@ -1,0 +1,56 @@
+/** ********** Fonts ********** **/
+* {
+  font-family: "CaskaydiaCove Nerd Font", "Lato", sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/** ********** Main Window ********** **/
+window {
+  background-color: transparent;
+}
+
+/** ********** Buttons ********** **/
+button {
+  background-color: #161925;
+  color: #cdd6f4;
+  border: 2px solid #282838;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 35%;
+  transition: all 0.2s ease-in-out;
+}
+
+button:focus,
+button:active,
+button:hover {
+  color: #FFFFFF;
+  background-color: #b4befe;
+  outline-style: none;
+}
+
+/** ********** Icons ********** **/
+#lock {
+  background-image: image(url("icons/lock_white.png"), url("/usr/share/wlogout/icons/lock_white.png"));
+}
+
+#logout {
+  background-image: image(url("icons/logout_white.png"), url("/usr/share/wlogout/icons/logout_white.png"));
+}
+
+#suspend {
+  background-image: image(url("icons/suspend_white.png"), url("/usr/share/wlogout/icons/suspend_white.png"));
+}
+
+#hibernate {
+  background-image: image(url("icons/hibernate_white.png"), url("/usr/share/wlogout/icons/hibernate_white.png"));
+}
+
+#shutdown {
+  background-image: image(url("icons/shutdown_white.png"), url("/usr/share/wlogout/icons/shutdown_white.png"));
+}
+
+#reboot {
+  background-image: image(url("icons/reboot_white.png"), url("/usr/share/wlogout/icons/reboot_white.png"));
+}

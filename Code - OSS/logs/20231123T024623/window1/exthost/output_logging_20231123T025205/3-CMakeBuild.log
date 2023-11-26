@@ -1,0 +1,144 @@
+[proc] Executing command: cmake --version
+[proc] Executing command: cmake -E capabilities
+[variant] Loaded new set of variants
+[kit] Detected kits definition version change from undefined to 2. Silently scanning for kits.
+[proc] Executing command: /usr/bin/clang -v
+[proc] Executing command: /usr/bin/clang-16 -v
+[proc] Executing command: /usr/bin/clang-cl -v
+[proc] Executing command: /usr/bin/gcc -v
+[proc] Executing command: /usr/bin/x86_64-linux-gnu-gcc -v
+[proc] Executing command: /usr/bin/x86_64-pc-linux-gnu-gcc -v
+[proc] Executing command: /usr/bin/x86_64-pc-linux-gnu-gcc-13.2.1 -v
+[proc] Executing command: /usr/bin/x86_64-pc-linux-gnu-gcc -v
+[proc] Executing command: /usr/bin/clang -v
+[kit] Found Kit (trusted): Clang 16.0.6 x86_64-pc-linux-gnu
+[kit] Found Kit (trusted): Clang 16.0.6 x86_64-pc-linux-gnu
+[kit] Found Kit (trusted): Clang-cl 16.0.6 x86_64-pc-windows-msvc
+[kit] Found Kit (trusted): GCC 13.2.1 x86_64-pc-linux-gnu
+[kit] Found Kit (trusted): GCC 13.2.1 x86_64-pc-linux-gnu
+[kit] Found Kit (trusted): GCC 13.2.1 x86_64-pc-linux-gnu
+[kit] Found Kit (trusted): GCC 13.2.1 x86_64-pc-linux-gnu
+[proc] Executing command: /usr/bin/cmake --version
+[proc] Executing command: /usr/bin/cmake -E capabilities
+[proc] Executing command: /usr/bin/clang -v
+[main] Configuring project: Hyprland 
+[proc] Executing command: /usr/bin/cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_C_COMPILER:FILEPATH=/usr/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/bin/clang++ -S/home/shel/Projects/_/Hyprland -B/home/shel/Projects/_/Hyprland/build -G Ninja
+[cmake] Not searching for unused variables given on the command line.
+[cmake] -- The C compiler identification is Clang 16.0.6
+[cmake] -- The CXX compiler identification is Clang 16.0.6
+[cmake] -- Detecting C compiler ABI info
+[cmake] -- Detecting C compiler ABI info - done
+[cmake] -- Check for working C compiler: /usr/bin/clang - skipped
+[cmake] -- Detecting C compile features
+[cmake] -- Detecting C compile features - done
+[cmake] -- Detecting CXX compiler ABI info
+[cmake] -- Detecting CXX compiler ABI info - done
+[cmake] -- Check for working CXX compiler: /usr/bin/clang++ - skipped
+[cmake] -- Detecting CXX compile features
+[cmake] -- Detecting CXX compile features - done
+[cmake] -- Gathering git info
+[cmake] CMake Error at CMakeLists.txt:30 (add_subdirectory):
+[cmake]   The source directory
+[cmake] 
+[cmake]     /home/shel/Projects/_/Hyprland/subprojects/udis86
+[cmake] 
+[cmake]   does not contain a CMakeLists.txt file.
+[cmake] 
+[cmake] 
+[cmake] -- Setting up wlroots
+[cmake] -- Found WaylandScanner at /usr/bin/wayland-scanner
+[cmake] -- Found wayland-protocols at //usr/share/wayland-protocols
+[cmake] -- Configuring Hyprland in Debug with CMake
+[cmake] -- Checking deps...
+[cmake] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[cmake] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[cmake] -- Found Threads: TRUE  
+[cmake] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+[cmake] -- Found OpenGL: /usr/lib/libOpenGL.so   
+[cmake] -- Checking for modules 'wayland-server;wayland-client;wayland-cursor;wayland-protocols;cairo;libdrm;xkbcommon;libinput;pango;pangocairo;pixman-1'
+[cmake] --   Found wayland-server, version 1.22.0
+[cmake] --   Found wayland-client, version 1.22.0
+[cmake] --   Found wayland-cursor, version 1.22.0
+[cmake] --   Found wayland-protocols, version 1.32
+[cmake] --   Found cairo, version 1.18.0
+[cmake] --   Found libdrm, version 2.4.118
+[cmake] --   Found xkbcommon, version 1.6.0
+[cmake] --   Found libinput, version 1.24.0
+[cmake] --   Found pango, version 1.51.0
+[cmake] --   Found pangocairo, version 1.51.0
+[cmake] --   Found pixman-1, version 0.42.2
+[cmake] -- Setting debug flags
+[cmake] -- Looking for execinfo.h
+[cmake] -- Looking for execinfo.h - found
+[cmake] -- Configuration supports execinfo
+[cmake] -- Looking for backtrace in execinfo
+[cmake] -- Looking for backtrace in execinfo - not found
+[cmake] -- XWAYLAND Enabled (NO_XWAYLAND not defined) checking deps...
+[cmake] -- Checking for module 'xcb'
+[cmake] --   Found xcb, version 1.16
+[cmake] -- SYSTEMD support is requested (NO_SYSTEMD not defined) checking deps...
+[cmake] -- Looking for systemd/sd-daemon.h
+[cmake] -- Looking for systemd/sd-daemon.h - found
+[cmake] -- Checking for module 'libsystemd'
+[cmake] --   Found libsystemd, version 254
+[cmake] -- Systemd found
+[cmake] -- Setting precompiled headers
+[cmake] -- Setting link libraries
+[cmake] Could not open input file: No such file or directory
+[cmake] Could not open input file: No such file or directory
+[cmake] Could not open input file: No such file or directory
+[cmake] Could not open input file: No such file or directory
+[cmake] -- Configuring incomplete, errors occurred!
+[proc] The command: /usr/bin/cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_C_COMPILER:FILEPATH=/usr/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/bin/clang++ -S/home/shel/Projects/_/Hyprland -B/home/shel/Projects/_/Hyprland/build -G Ninja exited with code: 1
+[main] Building folder: Hyprland 
+[main] Configuring project: Hyprland 
+[proc] Executing command: /usr/bin/cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_C_COMPILER:FILEPATH=/usr/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/bin/clang++ -S/home/shel/Projects/_/Hyprland -B/home/shel/Projects/_/Hyprland/build -G Ninja
+[cmake] Not searching for unused variables given on the command line.
+[cmake] -- Gathering git info
+[cmake] CMake Error at CMakeLists.txt:30 (add_subdirectory):
+[cmake]   The source directory
+[cmake] 
+[cmake]     /home/shel/Projects/_/Hyprland/subprojects/udis86
+[cmake] 
+[cmake]   does not contain a CMakeLists.txt file.
+[cmake] 
+[cmake] 
+[cmake] -- Setting up wlroots
+[cmake] -- Found WaylandScanner at /usr/bin/wayland-scanner
+[cmake] -- Found wayland-protocols at //usr/share/wayland-protocols
+[cmake] -- Configuring Hyprland in Debug with CMake
+[cmake] -- Checking deps...
+[cmake] -- Setting debug flags
+[cmake] -- Configuration supports execinfo
+[cmake] -- XWAYLAND Enabled (NO_XWAYLAND not defined) checking deps...
+[cmake] -- SYSTEMD support is requested (NO_SYSTEMD not defined) checking deps...
+[cmake] -- Systemd found
+[cmake] -- Setting precompiled headers
+[cmake] -- Setting link libraries
+[cmake] Could not open input file: No such file or directory
+[cmake] Could not open input file: No such file or directory
+[cmake] Could not open input file: No such file or directory
+[cmake] Could not open input file: No such file or directory
+[cmake] -- Configuring incomplete, errors occurred!
+[proc] The command: /usr/bin/cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_C_COMPILER:FILEPATH=/usr/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/bin/clang++ -S/home/shel/Projects/_/Hyprland -B/home/shel/Projects/_/Hyprland/build -G Ninja exited with code: 1
+[main] Configuring project: Hyprland 
+[proc] Executing command: /usr/bin/cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_C_COMPILER:FILEPATH=/usr/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/bin/clang++ -S/home/shel/Projects/_/Hyprland -B/home/shel/Projects/_/Hyprland/build -G Ninja --debugger --debugger-pipe /tmp/cmake-debugger-pipe-f2286ad1-834b-41d7-9e52-e9ef325429f5
+[cmake] Not searching for unused variables given on the command line.
+[cmake] Running with debugger on.
+[cmake] Waiting for debugger client to connect...
+[debugger] Connecting debugger on named pipe: "/tmp/cmake-debugger-pipe-f2286ad1-834b-41d7-9e52-e9ef325429f5"
+[cmake] Debugger client connected.
+[cmake] -- Gathering git info
+[cmake] CMake Error at CMakeLists.txt:30 (add_subdirectory):
+[cmake]   The source directory
+[cmake] 
+[cmake]     /home/shel/Projects/_/Hyprland/subprojects/udis86
+[cmake] 
+[cmake]   does not contain a CMakeLists.txt file.
+[cmake] 
+[cmake] 
+[cmake] -- Setting up wlroots
+[cmake] -- Found WaylandScanner at /usr/bin/wayland-scanner
+[cmake] -- Found wayland-protocols at //usr/share/wayland-protocols
+[cmake] -- Configuring Hyprland in Debug with CMake
+[cmake] -- Checking deps...

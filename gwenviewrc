@@ -1,0 +1,39 @@
+[$Version]
+update_info=gwenview.upd:SideBar_StatusBar_Rename,gwenview.upd:ImageView_AlphaBackgroundMode_Update,gwenview.upd:DeleteThumbnailSetting_Rename
+
+[General]
+LastUsedVersion=210800
+
+[KPropertiesDialog]
+2 screens: Window-Maximized=true
+
+[MainWindow]
+2 screens: Window-Maximized=true
+MenuBar=Disabled
+State=AAAA/wAAAAD9AAAAAAAAB2IAAAVeAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAA
+ToolBarsMovable=Disabled
+
+[Recent Files]
+File1[$e]=$HOME/Pictures/Ultrawide-Wallpapers/frp2rqcdtw381.png
+File10[$e]=$HOME/Pictures/Ultrawide-Wallpapers/cejg72qu8de61_alt.jpg
+File2[$e]=$HOME/Pictures/Ultrawide-Wallpapers/mhgesbjay6fa1.jpg
+File3[$e]=$HOME/Pictures/Ultrawide-Wallpapers/wallhaven-557971.jpg
+File4[$e]=$HOME/Pictures/Ultrawide-Wallpapers/wallhaven-d5krvm.jpg
+File5[$e]=$HOME/Pictures/Ultrawide-Wallpapers/wallhaven-732329.jpg
+File6[$e]=$HOME/Pictures/Ultrawide-Wallpapers/wallhaven-619307.jpg
+File7[$e]=$HOME/Pictures/Ultrawide-Wallpapers/wallhaven-530433.jpg
+File8[$e]=$HOME/Pictures/Ultrawide-Wallpapers/wallhaven-482534.jpg
+File9[$e]=$HOME/Pictures/Ultrawide-Wallpapers/4seBnk6.jpeg
+Name1[$e]=frp2rqcdtw381.png
+Name10[$e]=cejg72qu8de61_alt.jpg
+Name2[$e]=mhgesbjay6fa1.jpg
+Name3[$e]=wallhaven-557971.jpg
+Name4[$e]=wallhaven-d5krvm.jpg
+Name5[$e]=wallhaven-732329.jpg
+Name6[$e]=wallhaven-619307.jpg
+Name7[$e]=wallhaven-530433.jpg
+Name8[$e]=wallhaven-482534.jpg
+Name9[$e]=4seBnk6.jpeg
+
+[SideBar]
+InformationSplitterSizes=209,244

@@ -1,0 +1,7 @@
+2023-11-23 02:46:23.417 [info] update#setState disabled
+2023-11-23 02:46:23.417 [info] update#ctor - updates are disabled as there is no update URL
+2023-11-23 02:49:32.287 [info] Extension host with pid 206659 exited with code: 0, signal: unknown.
+2023-11-23 02:52:04.825 [info] Extension host with pid 211241 exited with code: 0, signal: unknown.
+2023-11-23 02:52:04.853 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 211229]: crashed with code 15 and reason 'killed'
+2023-11-23 03:07:13.972 [info] Extension host with pid 212002 exited with code: 0, signal: unknown.
+2023-11-23 03:07:13.978 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 211984]: crashed with code 15 and reason 'killed'

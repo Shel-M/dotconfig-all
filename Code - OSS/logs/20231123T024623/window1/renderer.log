@@ -1,0 +1,41 @@
+2023-11-23 02:46:24.193 [info] Started initializing default profile extensions in extensions installation folder. file:///home/shel/.vscode-oss/extensions
+2023-11-23 02:46:24.335 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/shel/.vscode-oss/extensions
+2023-11-23 02:46:27.041 [info] [perf] Render performance baseline is 20ms
+2023-11-23 02:47:09.894 [error] [Extension Host] (node:206659) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2023-11-23 02:49:36.066 [info] [perf] Render performance baseline is 23ms
+2023-11-23 02:52:08.598 [info] [perf] Render performance baseline is 21ms
+2023-11-23 02:53:17.197 [warning] [cmake-tools]: Couldn't find message for key cmake-tools.configuration.cmake.options.advanced.statusBarVisibility.variant.description.
+2023-11-23 02:53:17.203 [warning] [ms-vscode.cmake-tools]: Cannot register 'cmake.cmakePath'. This property is already registered.
+2023-11-23 03:04:41.674 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.674Z [error] [cmake] CMake Error at CMakeLists.txt:30 (add_subdirectory):
+2023-11-23 03:04:41.675 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.674Z [error] [cmake]   The source directory
+2023-11-23 03:04:41.675 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.674Z [error] [cmake] 
+2023-11-23 03:04:41.675 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.674Z [error] [cmake]     /home/shel/Projects/_/Hyprland/subprojects/udis86
+2023-11-23 03:04:41.675 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.674Z [error] [cmake] 
+2023-11-23 03:04:41.675 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.675Z [error] [cmake]   does not contain a CMakeLists.txt file.
+2023-11-23 03:04:41.676 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.675Z [error] [cmake] 
+2023-11-23 03:04:41.676 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:41.675Z [error] [cmake] 
+2023-11-23 03:04:42.258 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.257Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.259 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.259Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.262 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.261Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.264 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.264Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.411 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake] CMake Error at CMakeLists.txt:30 (add_subdirectory):
+2023-11-23 03:04:42.411 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake]   The source directory
+2023-11-23 03:04:42.411 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake] 
+2023-11-23 03:04:42.411 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake]     /home/shel/Projects/_/Hyprland/subprojects/udis86
+2023-11-23 03:04:42.412 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake] 
+2023-11-23 03:04:42.412 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake]   does not contain a CMakeLists.txt file.
+2023-11-23 03:04:42.412 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake] 
+2023-11-23 03:04:42.412 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.408Z [error] [cmake] 
+2023-11-23 03:04:42.469 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.469Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.471 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.471Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.475 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.473Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:42.476 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:42.475Z [error] [cmake] Could not open input file: No such file or directory
+2023-11-23 03:04:46.171 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.171Z [error] [cmake] CMake Error at CMakeLists.txt:30 (add_subdirectory):
+2023-11-23 03:04:46.171 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.171Z [error] [cmake]   The source directory
+2023-11-23 03:04:46.172 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.171Z [error] [cmake] 
+2023-11-23 03:04:46.172 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.171Z [error] [cmake]     /home/shel/Projects/_/Hyprland/subprojects/udis86
+2023-11-23 03:04:46.172 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.171Z [error] [cmake] 
+2023-11-23 03:04:46.172 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.172Z [error] [cmake]   does not contain a CMakeLists.txt file.
+2023-11-23 03:04:46.172 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.172Z [error] [cmake] 
+2023-11-23 03:04:46.173 [error] [Extension Host] [CMakeTools] 2023-11-23T10:04:46.172Z [error] [cmake] 

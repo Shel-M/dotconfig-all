@@ -1,0 +1,8 @@
+copy_on_select yes
+map ctrl+z clear_selection 
+
+
+# BEGIN_KITTY_THEME
+# Catppuccin-Mocha
+include current-theme.conf
+# END_KITTY_THEME

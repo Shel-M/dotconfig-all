@@ -1,0 +1,37 @@
+orientation: center 
+ target_workspace: 2
+Executing: hyprctl activewindow -j
+orientation: center 
+ target_workspace: 1
+Executing: hyprctl activewindow -j
+orientation: center 
+ target_workspace: 2
+Executing: hyprctl monitors -j
+Executing: hyprctl activewindow -j
+Executing: hyprctl workspaces -j
+managing workspace 1
+[
+    Monitor {
+        name: "DP-1",
+        x: 0,
+        active_workspace: Workspace {
+            id: 2,
+            monitor: None,
+        },
+    },
+]
+[
+    Workspace {
+        id: 1,
+        monitor: Some(
+            "DP-1",
+        ),
+    },
+]
+Executing: hyprctl dispatch -- workspace 1
+ok
+
+Setting orientation of DP-1 to center
+Executing: hyprctl dispatch -- layoutmsg orientationcenter
+ok
+
