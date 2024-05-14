@@ -1,0 +1,82 @@
+{
+  "layer": "bottom",
+  "position": "top",
+//  "mode": "dock",
+//  "exclusive": true,
+  "passthrough": false,
+  "gtk-layer-shell": true,
+  "height": 30,
+  "modules-left": [
+    "hyprland/workspaces",
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "memory",
+    "pulseaudio",
+    "pulseaudio#microphone",
+    "tray"
+  ],
+  "hyprland/workspaces": {
+    "sort-by-name": true,
+    "format": "{id}",
+    "show-special": true,
+    "persistent-workspaces": {
+      "*": 0
+    }
+  },
+  "tray": {
+    "icon-size": 14,
+    "spacing": 4
+  },
+  "clock": {
+    "format": " {:%I:%M   %a,%b %e}",
+    "interval": 60
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "tooltip": true,
+    "format-muted": " Muted",
+    "on-click": "pamixer -t",
+    "on-click-right": "pavucontrol",
+    "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%-",
+    "scroll-step": 5,
+    "format-icons": {
+      "headphone": "",
+      "hands-free": "",
+      "headset": "",
+      "phone": "",
+      "portable": "",
+      "car": "",
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    }
+  },
+  "pulseaudio#microphone": {
+    "format": "{format_source}",
+    "format-source": " {volume}%",
+    "format-source-muted": " Muted",
+    "on-click": "pamixer --default-source -t",
+    "on-scroll-up": "pamixer --default-source -i 5",
+    "on-scroll-down": "pamixer --default-source -d 5",
+    "scroll-step": 5
+  },
+
+
+  "memory": {
+    "interval": 1,
+    "format": "  {used:0.2f} G "
+    //"format": "  {used}G "
+  },
+
+  "disk": {
+    "interval": 30,
+    "format": "  {free} / {total}",
+  },
+}
+

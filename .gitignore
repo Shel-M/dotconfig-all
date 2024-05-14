@@ -1,0 +1,24 @@
+# Blacklist all
+*
+
+# Allow whitelist on dirs
+!*/ 
+# Whitelist specific
+!.gitignore
+!.git/**/*
+
+!/hypr/**/*
+!/waybar/**/*
+!/btop/**/*
+!/fish/**/*
+!/fuzzel/**/*
+!/nvim/**/*
+!/kitty/**/*
+!/Kvantum/**/*
+!/qt*ct/**/*
+!/xdg-desktop-portal/**/*
+!/gtk-*/**/*
+
+# Reblacklist in some cases
+nvim-b
+
