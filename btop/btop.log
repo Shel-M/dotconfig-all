@@ -85,3 +85,11 @@ btop++ needs an interactive shell to run.
 2025/02/05 (20:57:22) | ===> btop++ v.1.4.0
 2025/02/05 (20:57:22) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
 2025/02/05 (20:57:22) | WARNING: ROCm SMI: Failed to get PCIe throughput
+
+2025/03/02 (22:54:26) | ===> btop++ v.1.4.0
+2025/03/02 (22:54:26) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/02 (22:54:26) | WARNING: ROCm SMI: Failed to get PCIe throughput
+
+2025/03/10 (00:58:51) | ===> btop++ v.1.4.0
+2025/03/10 (00:58:51) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/10 (00:58:51) | WARNING: ROCm SMI: Failed to get PCIe throughput
