@@ -1,2 +1,2 @@
-function boot-windows; sudo efibootmgr --bootnext 2; end
+function boot-windows; sudo efibootmgr --bootnext 0; end
 
