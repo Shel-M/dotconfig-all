@@ -93,3 +93,34 @@ btop++ needs an interactive shell to run.
 2025/03/10 (00:58:51) | ===> btop++ v.1.4.0
 2025/03/10 (00:58:51) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
 2025/03/10 (00:58:51) | WARNING: ROCm SMI: Failed to get PCIe throughput
+
+2025/03/11 (23:19:17) | ===> btop++ v.1.4.0
+2025/03/11 (23:19:17) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/11 (23:19:17) | WARNING: ROCm SMI: Failed to get PCIe throughput
+
+2025/03/12 (21:55:34) | ===> btop++ v.1.4.0
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get PCIe throughput
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get maximum GPU power draw, defaulting to 225W
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get VRAM utilization
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get GPU power usage
+2025/03/12 (21:55:34) | WARNING: ROCm SMI: Failed to get PCIe throughput
+
+2025/03/31 (18:17:43) | ===> btop++ v.1.4.0
+2025/03/31 (18:17:43) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/31 (18:17:44) | WARNING: ROCm SMI: Failed to get PCIe throughput
+2025/03/31 (18:17:44) | WARNING: ROCm SMI: Failed to get maximum GPU power draw, defaulting to 225W
+2025/03/31 (18:17:44) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/03/31 (18:17:44) | WARNING: ROCm SMI: Failed to get VRAM utilization
+2025/03/31 (18:17:44) | WARNING: ROCm SMI: Failed to get GPU power usage
+2025/03/31 (18:17:44) | WARNING: ROCm SMI: Failed to get PCIe throughput
+
+2025/04/29 (01:35:10) | ===> btop++ v.1.4.0
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get PCIe throughput
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get maximum GPU power draw, defaulting to 225W
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get maximum GPU temperature, defaulting to 110°C
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get VRAM utilization
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get GPU power usage
+2025/04/29 (01:35:10) | WARNING: ROCm SMI: Failed to get PCIe throughput
