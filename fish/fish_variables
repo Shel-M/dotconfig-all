@@ -44,4 +44,4 @@ SETUVAR fish_pager_color_selected_background:\x1d
 SETUVAR fish_pager_color_selected_completion:\x1d
 SETUVAR fish_pager_color_selected_description:\x1d
 SETUVAR fish_pager_color_selected_prefix:\x1d
-SETUVAR fish_user_paths:/home/shel/\x2epyenv/bin\x1e/home/shel/\x2ecargo/bin\x1e/home/shel/go/bin
+SETUVAR fish_user_paths:/home/shel/\x2elocal/bin\x1e/home/shel/\x2epyenv/bin\x1e/home/shel/\x2ecargo/bin\x1e/home/shel/go/bin
