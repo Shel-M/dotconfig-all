@@ -88,6 +88,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1 .")
 	hl.exec_cmd("steam -silent")
+	hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
 end)
 
 -------------------------------
@@ -99,7 +100,8 @@ end)
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_THEME", "Catppuccin-Mocha-Dark-Cursors")
-hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("QT_QPA_PLATFORMTHEME", "kde")
+hl.env("QT_QPA_PLATFORM", "wayland")
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("hyprctl setcursor Catppuccin-Mocha-Dark-Cursors 24")
@@ -222,6 +224,19 @@ hl.animation({ leaf = "zoomFactor", enabled = true, speed = 7, bezier = "quick" 
 --     border_size = 0,
 --     rounding    = 0,
 -- })
+hl.window_rule({
+	name = "xwayland-video-bridge-fixes",
+	match = {
+		class = "xwaylandvideobridge",
+	},
+
+	no_initial_focus = true,
+	no_focus = true,
+	no_anim = true,
+	no_blur = true,
+	max_size = { 1, 1 },
+	opacity = 0.0,
+})
 
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
 hl.config({
